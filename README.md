@@ -50,12 +50,12 @@ Total: **73,697** lines of code across **142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 7 | 115 | 3 | 3 | 0 | 129 |
-| 360d | 2025-12-09 | 22 | 400 | 3 | 22 | 4 | 457 |
-| last720d | 2024-12-14 | 53 | 922 | 3 | 63 | 6 | 1076 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 7 | 113 | 3 | 3 | 0 | 129 |
+| 360d | 2025-12-10 | 22 | 399 | 3 | 22 | 4 | 457 |
+| last720d | 2024-12-15 | 52 | 921 | 3 | 63 | 6 | 1068 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for talhelper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:57:55Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:23:15Z._
