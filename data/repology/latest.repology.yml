@@ -59,6 +59,18 @@
     - nevivurn@nevi.dev
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: talhelper
+  visiblename: talhelper
+  version: 3.1.17
+  origversion: null
+  status: newest
+  summary: Help creating Talos kubernetes cluster
+  maintainers:
+    - edwin@madtech.cx
+    - nevivurn@nevi.dev
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: talhelper
   visiblename: talhelper
