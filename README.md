@@ -50,12 +50,12 @@ Total: **73,697** lines of code across **142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 6 | 105 | 3 | 3 | 0 | 118 |
-| 360d | 2025-12-16 | 22 | 391 | 3 | 22 | 4 | 445 |
-| last720d | 2024-12-21 | 50 | 905 | 3 | 63 | 6 | 1047 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 6 | 104 | 3 | 3 | 0 | 118 |
+| 360d | 2025-12-17 | 22 | 388 | 3 | 22 | 4 | 445 |
+| last720d | 2024-12-22 | 50 | 905 | 3 | 63 | 6 | 1047 |
 
 ## Release assets
 
@@ -71,6 +71,16 @@ Total: **73,697** lines of code across **142** files in the top 5 languages.
 | [talhelper_windows_arm64.tar.gz](https://github.com/budimanjojo/talhelper/releases/download/v3.1.17/talhelper_windows_arm64.tar.gz) | 16.9 MiB | `native/win/arm64` |
 | [talhelper_windows_arm64.zip](https://github.com/budimanjojo/talhelper/releases/download/v3.1.17/talhelper_windows_arm64.zip) | 16.9 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/talhelper). **6** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.1.17` | ✅ latest |
+| Nix unstable | `3.1.17` | ✅ latest |
+| openSUSE Tumbleweed | `3.1.17` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for talhelper lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `talhelper` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +90,4 @@ Install metadata for talhelper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:55:04Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:21:17Z._
