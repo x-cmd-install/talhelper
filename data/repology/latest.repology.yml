@@ -95,10 +95,34 @@
     - talhelper-zsh-completion
   visiblename: talhelper
   version: 3.1.17
-  origversion: 3.1.17-1.1
+  origversion: 3.1.17-1.2
   status: newest
   summary: Tool to help creating Talos kubernetes cluster
   licenses:
     - BSD-3-Clause
   categories:
     - Unspecified
+- repo: vaur
+  srcname: talhelper
+  binname: talhelper
+  visiblename: talhelper
+  version: 3.1.17
+  origversion: 3.1.17-1
+  status: newest
+  summary: A tool to help create Talos clusters in your GitOps repository
+  maintainers:
+    - andreas_baumann@aur
+  licenses:
+    - BSD-3-Clause
+- repo: vaur
+  srcname: talhelper-bin
+  binname: talhelper-bin
+  visiblename: talhelper-bin
+  version: 3.1.17
+  origversion: 3.1.17-1
+  status: newest
+  summary: A tool to help creating Talos cluster in GitOps way.
+  maintainers:
+    - budimanjojo@aur
+  licenses:
+    - BSD-3-Clause
